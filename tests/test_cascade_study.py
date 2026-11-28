@@ -5,7 +5,7 @@ import uuid
 from argparse import Namespace
 from pathlib import Path
 
-import cascade_study as study
+import cascade as study
 
 
 class FixedRandom:
